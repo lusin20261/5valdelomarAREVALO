@@ -12,6 +12,8 @@ while true:
     print("---------------")
 
     opcion=input("elige una opcion")
+    if opcion=="1"
+    num1=input("ingresa el primer numero :")
     
 
 
